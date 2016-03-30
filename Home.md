@@ -10,7 +10,7 @@
 
 # ***目录***
 
-# [前言](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Home/_edit#%E5%89%8D%E8%A8%80)
+# [前言](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Home/_edit#%E5%89%8D%E8%A8%80-1)
 # [序](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Home/_edit#%E5%BA%8F-1)
 # 1. [定义阶段]
 ## a) [定义项目]
@@ -154,5 +154,4 @@
 >	《Getting Design Right》一书中的作者为美国康奈尔大学（Cornell University）运筹学与信息工程系（School of Operations Research and Information Engineering）教授 Peter L. Jackson 博士，其于1980年在美国斯坦福大学获得运筹学博士学位，现在美国康奈尔大学致力于集成制造的规划、运输和库存管理、供应链管理以及商业模式和数据分析等研究，同时其教授的课程集中于将运筹学和系统工程加以应用。
 
 >	《Getting Design Right》一书中的推荐者为美国康奈尔大学系统工程系（Systems Engineering）教授David Schneider博士，其于2007年年在美国康奈尔大学获得机械工程学博士学位，现在该大学致力于非确定多项式（NP-Hard）的计算机科学问题研究及其用于控制机器人系统、系统工程优势研究等，同时其教授的课程集中于工程教育、基于模型的系统工程（MBSE）等等。
-
 
