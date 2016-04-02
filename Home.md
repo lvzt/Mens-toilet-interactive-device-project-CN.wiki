@@ -10,8 +10,8 @@
 
 # ***目录***
 
-# [前言](https://github.com/lvzt/Getting-Design-Right-CN.wiki.git)
-# [序](https://github.com/lvzt/Getting-Design-Right-CN.wiki.git)
+# [前言](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Preface)
+# [序](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Preface)
 # 1. [定义阶段]
 ## a) [定义项目]
 ###  i. [项目选择]
