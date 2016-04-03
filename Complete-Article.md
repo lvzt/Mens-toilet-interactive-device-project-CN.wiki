@@ -12,8 +12,8 @@
 
 # [前言](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#%E5%89%8D%E8%A8%80-1)
 # [序](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#%E5%BA%8F-1)
-# 1.	[定义阶段](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#1----%E5%AE%9A%E4%B9%89%E9%98%B6%E6%AE%B5-1)
-## a)	[定义项目](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#a---%E5%AE%9A%E4%B9%89%E9%A1%B9%E7%9B%AE-1)
+# 1.	[定义阶段](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#1----%E5%AE%9A%E4%B9%89%E9%98%B6%E6%AE%B5-1)
+## a)	[定义项目](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#a---%E5%AE%9A%E4%B9%89%E9%A1%B9%E7%9B%AE-1)
 ### i.	[项目选择](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#i--%E9%A1%B9%E7%9B%AE%E9%80%89%E6%8B%A9-1)
 ### ii.	[绘制项目概念草图](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#ii-%E7%BB%98%E5%88%B6%E9%A1%B9%E7%9B%AE%E6%A6%82%E5%BF%B5%E8%8D%89%E5%9B%BE-1)
 ### iii. [定义并裁剪流程](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#iii----%E5%AE%9A%E4%B9%89%E5%B9%B6%E8%A3%81%E5%89%AA%E6%B5%81%E7%A8%8B-1)
