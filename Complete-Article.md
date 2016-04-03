@@ -19,21 +19,20 @@
 ### iii. [[定义并裁剪流程|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iii----%E5%AE%9A%E4%B9%89%E5%B9%B6%E8%A3%81%E5%89%AA%E6%B5%81%E7%A8%8B]]
 ### iv.	[[识别所有者、用户及客户|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#iv-%E8%AF%86%E5%88%AB%E6%89%80%E6%9C%89%E8%80%85%E7%94%A8%E6%88%B7%E5%8F%8A%E5%AE%A2%E6%88%B7-1]]
 ### v.	[[编写项目使命说明书|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#v--%E7%BC%96%E5%86%99%E9%A1%B9%E7%9B%AE%E4%BD%BF%E5%91%BD%E8%AF%B4%E6%98%8E%E4%B9%A6-1]]
-## b)	项目背景
-### i.	定义系统边界
-### ii.	用文档记录系统背景
-### 1).	背景视图
-### 2).	背景矩阵
-### iii.	分析当前背景
-### iv.	收集客户意见
-## c)	项目（产品）目标总结
-## d)	定义功能需求
-### i.	收集用例
-### ii.	对用例进行优先级排序
-### iii.	描述用例行为
-### iv.	根据以上用例行为的描述总结该装置的功能需求
-### v.	重复以上步骤分析其它用例
-# 2.	衡量阶段
+## b)	[[项目背景|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#b---%E9%A1%B9%E7%9B%AE%E8%83%8C%E6%99%AF-1]]
+### i.	[[定义系统边界|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#i--%E5%AE%9A%E4%B9%89%E7%B3%BB%E7%BB%9F%E8%BE%B9%E7%95%8C-1]]
+### ii.	[[用文档记录系统背景|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#ii-%E7%94%A8%E6%96%87%E6%A1%A3%E8%AE%B0%E5%BD%95%E7%B3%BB%E7%BB%9F%E8%83%8C%E6%99%AF-1]]
+### 1).	[[背景视图|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#1-%E8%83%8C%E6%99%AF%E8%A7%86%E5%9B%BE-1]]
+### 2).	[[背景矩阵|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#2-%E8%83%8C%E6%99%AF%E7%9F%A9%E9%98%B5-1]]
+### iii.	[[分析当前背景|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iii----%E5%88%86%E6%9E%90%E5%BD%93%E5%89%8D%E8%83%8C%E6%99%AF-1]]
+### iv.	[[收集客户意见|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iv-%E6%94%B6%E9%9B%86%E5%AE%A2%E6%88%B7%E6%84%8F%E8%A7%81-1]]
+## c)	[[项目（产品）目标总结|]]
+## d)	[[定义功能需求|]]
+### i.	[[收集用例|]]
+### ii.	[[对用例进行优先级排序|]]
+### iii.	[[描述用例行为|]]
+### iv.	[[根据以上用例行为的描述总结该装置的功能需求|]]
+### v.	[[重复以上步骤分析其它用例|]]# 2.	衡量阶段
 ## a)	衡量需要
 ### i.	确定有效性测量（measure of effectiveness）
 ### ii.	实施目标-问题-衡量方法
