@@ -16,7 +16,7 @@
 ## a)	[定义项目](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#a---%E5%AE%9A%E4%B9%89%E9%A1%B9%E7%9B%AE-1)
 ### i.	[项目选择](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#i--%E9%A1%B9%E7%9B%AE%E9%80%89%E6%8B%A9-1)
 ### ii.	[绘制项目概念草图](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#ii-%E7%BB%98%E5%88%B6%E9%A1%B9%E7%9B%AE%E6%A6%82%E5%BF%B5%E8%8D%89%E5%9B%BE-1)
-### iii. [定义并裁剪流程](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#iii----%E5%AE%9A%E4%B9%89%E5%B9%B6%E8%A3%81%E5%89%AA%E6%B5%81%E7%A8%8B-1)
+### iii. [定义并裁剪流程](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iii----%E5%AE%9A%E4%B9%89%E5%B9%B6%E8%A3%81%E5%89%AA%E6%B5%81%E7%A8%8B)
 ### iv.	[识别所有者、用户及客户](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#iv-%E8%AF%86%E5%88%AB%E6%89%80%E6%9C%89%E8%80%85%E7%94%A8%E6%88%B7%E5%8F%8A%E5%AE%A2%E6%88%B7-1)
 ### v.	[编写项目使命说明书](https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article/_edit#v--%E7%BC%96%E5%86%99%E9%A1%B9%E7%9B%AE%E4%BD%BF%E5%91%BD%E8%AF%B4%E6%98%8E%E4%B9%A6-1)
 ## b)	项目背景
