@@ -54,93 +54,93 @@
 ## c)	[[识别客户提议|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#c--%E8%AF%86%E5%88%AB%E5%AE%A2%E6%88%B7%E6%8F%90%E8%AE%AE]]
 # 3.	[[探索阶段|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#3----%E6%8E%A2%E7%B4%A2%E9%98%B6%E6%AE%B5-1]]
 ### a)	[[探索与现有设计问题相关的概念|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#a---%E6%8E%A2%E7%B4%A2%E4%B8%8E%E7%8E%B0%E6%9C%89%E8%AE%BE%E8%AE%A1%E9%97%AE%E9%A2%98%E7%9B%B8%E5%85%B3%E7%9A%84%E6%A6%82%E5%BF%B5]]
-### i.	[[阐明问题并分解功能|]]
-### ii.	[[头脑风暴及研究|]]
-### iii. [[整理概念片段|]]
-### iv.	[[裁剪及扩展|]]
-## b)	[[探索概念|]]
-### i.	[[合并概念片段|]]
-### ii.	[[产生完整的解决方案|]]
-## c)	[[识别子系统|]]
-# 4.	优化阶段
-## a)	选择概念
-### i.	识别候选设计方案
-### ii.	识别相关属性（产品目标）
-### iii.	完成初始筛选
-### iv.	逐属性评估候选方案
-### v.	为每条属性分配权重
-### vi.	计算权重并选择备选方案
-## b)	优化变量
-### i.	定义产品家族
-# 5.	开发阶段
-## a)	根据子系统功能设计系统行为
-### i.	回顾用例、背景和功能需求
-### ii.	将行为映射到子系统上
-### iii.	识别消息、触发和接口
-### iv.	识别系统状态
-### v.	为行为设置目标
-### vi.	提取功能需求
-### vii.	将衍生需求追溯回原始需求
-### viii.	将运行描述模板集中化
-## b)	设计子系统的功能控制
-### i.	识别功能关系
-### ii.	总结状态变化
-## c)	设计系统结构
-### i.	识别接口并最终决定子系统
-### ii.	记录各子系统之间的联系
-### iii.	识别突变交互
-### iv.	绘制设计草图
-### v.	粗略材料清单
-### vi.	将目标技术性能测量分配到子系统
-# 6.	确认阶段
-## a)	验证需求
-### i.	实施设计评审
-### 1).	确定是否达到进入标准
-### 2).	安排评审会议时间
-### 3).	展示设计
-### 4).	收集评审小组的意见
-### 5).	使用退出标准衡量评审是否已经通过
-### 6).	如果评审没有通过重新安排时间再次进行评审
-### ii.	开发测试计划
-### 1).	识别行为测试顺序
-### 2).	开发行为测试方法
-### 3).	对非功能行为进行测试
-### 4).	将测试活动映射到系统需求上
-## b)	管理设计风险
-### i.	进行故障模式和效应分析（FMEA）
-### 1).	选取要分析的项或功能
-### 2).	识别出每一项的故障模式
-### 3).	对每一个故障模式所造成的影响进行评价
-### 4).	使用头脑风暴寻找每一个故障模式的可能原因
-### 5).	寻找每个原因的纠正行为的方法
-### 6).	对潜在影响的严重性进行排序
-### 7).	对每个可能原因发生的可能性进行排序
-### 8).	评价风险
-### 9).	确定纠正行为的优先级
-# 7.	执行阶段
-## a)	安排项目时间并跟踪其进度
-### i.	开发项目任务列表（工作分解结构）
-### ii.	估计任务持续时间
-### iii.	跟踪任务完成情况
-### iv.	识别任务的输入、输出和可交付性
-### v.	建立任务优先顺序关系
-### vi.	决定开始和结束时间
-### vii.	用甘特图显示时间安排
-### viii.	根据资源的可用性调整开始时间
-## b)	实施项目评审
-# 8.	迭代阶段
-## a)	迭代至可行（退回）
-### i.	退回策略
-## b)	迭代并提高功能
-## c)	按层级迭代
-### i.	一层层的分解：V 示意图
-### 1).	将功能具体化在行为上
-### 2).	分配非功能需求
-### 3).	保持层级结构和追踪性
-## d)	具体和抽象
-# 附录1 IBM Rational Rhapsody 绘制黑盒系统模型
-# 附录2 IBM Rational Rhapsody 绘制白盒系统模型
-# 结束语
+### i.	[[阐明问题并分解功能|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#i--%E9%98%90%E6%98%8E%E9%97%AE%E9%A2%98%E5%B9%B6%E5%88%86%E8%A7%A3%E5%8A%9F%E8%83%BD-1]]
+### ii.	[[头脑风暴及研究|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#ii-%E5%A4%B4%E8%84%91%E9%A3%8E%E6%9A%B4%E5%8F%8A%E7%A0%94%E7%A9%B6-1]]
+### iii. [[整理概念片段|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iii-%E6%95%B4%E7%90%86%E6%A6%82%E5%BF%B5%E7%89%87%E6%AE%B5-1]]
+### iv.	[[裁剪及扩展|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iv-%E8%A3%81%E5%89%AA%E5%8F%8A%E6%89%A9%E5%B1%95-1]]
+## b)	[[探索概念|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#b---%E6%8E%A2%E7%B4%A2%E6%A6%82%E5%BF%B5-1]]
+### i.	[[合并概念片段|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#i--%E5%90%88%E5%B9%B6%E6%A6%82%E5%BF%B5%E7%89%87%E6%AE%B5-1]]
+### ii.	[[产生完整的解决方案|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#ii-%E4%BA%A7%E7%94%9F%E5%AE%8C%E6%95%B4%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88-1]]
+## c)	[[识别子系统|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#c---%E8%AF%86%E5%88%AB%E5%AD%90%E7%B3%BB%E7%BB%9F-1]]
+# 4.	[[优化阶段|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#4----%E4%BC%98%E5%8C%96%E9%98%B6%E6%AE%B5-1]]
+## a)	[[选择概念|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#a---%E9%80%89%E6%8B%A9%E6%A6%82%E5%BF%B5-1]]
+### i.	[[识别候选设计方案|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#i--%E8%AF%86%E5%88%AB%E5%80%99%E9%80%89%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-1]]
+### ii.	[[识别相关属性（产品目标）|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#ii-%E8%AF%86%E5%88%AB%E7%9B%B8%E5%85%B3%E5%B1%9E%E6%80%A7%E4%BA%A7%E5%93%81%E7%9B%AE%E6%A0%87-1]]
+### iii. [[完成初始筛选|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iii-%E5%AE%8C%E6%88%90%E5%88%9D%E5%A7%8B%E7%AD%9B%E9%80%89]]
+### iv.	[[逐属性评估候选方案|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iv-%E9%80%90%E5%B1%9E%E6%80%A7%E8%AF%84%E4%BC%B0%E5%80%99%E9%80%89%E6%96%B9%E6%A1%88-1]]
+### v.	[[为每条属性分配权重|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#v--%E4%B8%BA%E6%AF%8F%E6%9D%A1%E5%B1%9E%E6%80%A7%E5%88%86%E9%85%8D%E6%9D%83%E9%87%8D-1]]
+### vi.	[[计算权重并选择备选方案|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#vi-%E8%AE%A1%E7%AE%97%E6%9D%83%E9%87%8D%E5%B9%B6%E9%80%89%E6%8B%A9%E5%A4%87%E9%80%89%E6%96%B9%E6%A1%88-1]]
+## b)	[[优化变量|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#b---%E4%BC%98%E5%8C%96%E5%8F%98%E9%87%8F-1]]
+### i.	[[定义产品家族|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#i--%E5%AE%9A%E4%B9%89%E4%BA%A7%E5%93%81%E5%AE%B6%E6%97%8F-1]]
+# 5.	[[开发阶段|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#5----%E5%BC%80%E5%8F%91%E9%98%B6%E6%AE%B5-1]]
+## a)	[[根据子系统功能设计系统行为|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#a---%E6%A0%B9%E6%8D%AE%E5%AD%90%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E8%AE%BE%E8%AE%A1%E7%B3%BB%E7%BB%9F%E8%A1%8C%E4%B8%BA-1]]
+### i.	[[回顾用例、背景和功能需求|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#i--%E5%9B%9E%E9%A1%BE%E7%94%A8%E4%BE%8B%E8%83%8C%E6%99%AF%E5%92%8C%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82-1]]
+### ii.	[[将行为映射到子系统上|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#ii-%E5%B0%86%E8%A1%8C%E4%B8%BA%E6%98%A0%E5%B0%84%E5%88%B0%E5%AD%90%E7%B3%BB%E7%BB%9F%E4%B8%8A-1]]
+### iii. [[识别消息、触发和接口|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iii----%E8%AF%86%E5%88%AB%E6%B6%88%E6%81%AF%E8%A7%A6%E5%8F%91%E5%92%8C%E6%8E%A5%E5%8F%A3-1]]
+### iv.	[[识别系统状态|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iv-%E8%AF%86%E5%88%AB%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81-1]]
+### v.	[[为行为设置目标|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#v--%E4%B8%BA%E8%A1%8C%E4%B8%BA%E8%AE%BE%E7%BD%AE%E7%9B%AE%E6%A0%87-1]]
+### vi.	[[提取功能需求|]]
+### vii. [[将衍生需求追溯回原始需求|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#vii----%E5%B0%86%E8%A1%8D%E7%94%9F%E9%9C%80%E6%B1%82%E8%BF%BD%E6%BA%AF%E5%9B%9E%E5%8E%9F%E5%A7%8B%E9%9C%80%E6%B1%82-1]]
+### viii. [[将运行描述模板集中化|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#viii---%E5%B0%86%E8%BF%90%E8%A1%8C%E6%8F%8F%E8%BF%B0%E6%A8%A1%E6%9D%BF%E9%9B%86%E4%B8%AD%E5%8C%96-1]]
+## b)	[[设计子系统的功能控制|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#b---%E8%AE%BE%E8%AE%A1%E5%AD%90%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%8A%9F%E8%83%BD%E6%8E%A7%E5%88%B6-1]]
+### i.	[[识别功能关系|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#i--%E8%AF%86%E5%88%AB%E5%8A%9F%E8%83%BD%E5%85%B3%E7%B3%BB-1]]
+### ii.	[[总结状态变化|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#ii-%E6%80%BB%E7%BB%93%E7%8A%B6%E6%80%81%E5%8F%98%E5%8C%96-1]]
+## c)	[[设计系统结构|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#c---%E8%AE%BE%E8%AE%A1%E7%B3%BB%E7%BB%9F%E7%BB%93%E6%9E%84-1]]
+### i.	[[识别接口并最终决定子系统|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#i--%E8%AF%86%E5%88%AB%E6%8E%A5%E5%8F%A3%E5%B9%B6%E6%9C%80%E7%BB%88%E5%86%B3%E5%AE%9A%E5%AD%90%E7%B3%BB%E7%BB%9F-1]]
+### ii.	[[记录各子系统之间的联系|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#ii-%E8%AE%B0%E5%BD%95%E5%90%84%E5%AD%90%E7%B3%BB%E7%BB%9F%E4%B9%8B%E9%97%B4%E7%9A%84%E8%81%94%E7%B3%BB-1]]
+### iii. [[识别突变交互|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iii----%E8%AF%86%E5%88%AB%E7%AA%81%E5%8F%98%E4%BA%A4%E4%BA%92-1]]
+### iv.	[[绘制设计草图|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#iv-%E7%BB%98%E5%88%B6%E8%AE%BE%E8%AE%A1%E8%8D%89%E5%9B%BE-1]]
+### v.	[[粗略材料清单|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#v--%E7%B2%97%E7%95%A5%E6%9D%90%E6%96%99%E6%B8%85%E5%8D%95-1]]
+### vi.	[[将目标技术性能测量分配到子系统|https://github.com/lvzt/Getting-Design-Right-CN/wiki/Complete-Article#vi-%E5%B0%86%E7%9B%AE%E6%A0%87%E6%8A%80%E6%9C%AF%E6%80%A7%E8%83%BD%E6%B5%8B%E9%87%8F%E5%88%86%E9%85%8D%E5%88%B0%E5%AD%90%E7%B3%BB%E7%BB%9F-1]]
+# 6.	[[确认阶段|]]
+## a)	[[验证需求|]]
+### i.	[[实施设计评审|]]
+### 1).	[[确定是否达到进入标准|]]
+### 2).	[[安排评审会议时间|]]
+### 3).	[[展示设计|]]
+### 4).	[[收集评审小组的意见|]]
+### 5).	[[使用退出标准衡量评审是否已经通过|]]
+### 6).	[[如果评审没有通过重新安排时间再次进行评审|]]
+### ii.	[[开发测试计划|]]
+### 1).	[[识别行为测试顺序|]]
+### 2).	[[开发行为测试方法|]]
+### 3).	[[对非功能行为进行测试|]]
+### 4).	[[将测试活动映射到系统需求上|]]
+## b)	[[管理设计风险|]]
+### i.	[[进行故障模式和效应分析（FMEA）|]]
+### 1).	[[选取要分析的项或功能|]]
+### 2).	[[识别出每一项的故障模式|]]
+### 3).	[[对每一个故障模式所造成的影响进行评价|]]
+### 4).	[[使用头脑风暴寻找每一个故障模式的可能原因|]]
+### 5).	[[寻找每个原因的纠正行为的方法|]]
+### 6).	[[对潜在影响的严重性进行排序|]]
+### 7).	[[对每个可能原因发生的可能性进行排序|]]
+### 8).	[[评价风险|]]
+### 9).	[[确定纠正行为的优先级|]]
+# 7.	[[执行阶段|]]
+## a)	[[安排项目时间并跟踪其进度|]]
+### i.	[[开发项目任务列表（工作分解结构）|]]
+### ii.	[[估计任务持续时间|]]
+### iii. [[跟踪任务完成情况|]]
+### iv.	[[识别任务的输入、输出和可交付性|]]
+### v.	[[建立任务优先顺序关系|]]
+### vi.	[[决定开始和结束时间|]]
+### vii. [[用甘特图显示时间安排|]]
+### viii. [[根据资源的可用性调整开始时间|]]
+## b)	[[实施项目评审|]]
+# 8.	[[迭代阶段|]]
+## a)	[[迭代至可行（退回）|]]
+### i.	[[退回策略|]]
+## b)	[[迭代并提高功能|]]
+## c)	[[按层级迭代|]]
+### i.	[[一层层的分解：V 示意图|]]
+### 1).	[[将功能具体化在行为上|]]
+### 2).	[[分配非功能需求|]]
+### 3).	[[保持层级结构和追踪性|]]
+## d)	[[具体和抽象|]]
+# 附录1 [[IBM Rational Rhapsody 绘制黑盒系统模型|]]
+# 附录2 [[IBM Rational Rhapsody 绘制白盒系统模型|]]
+# [[结束语|]]
  
 # 前言
 
@@ -1538,10 +1538,12 @@ OR 12	处于休眠状态的互动装置在第二天早上能够自动开启	早�
 						互动装置能够显示提示请其离开	显示提示请其离开	
 						调用（返回）		
 
-vi.	提取功能需求
-	运行描述模板是非常有用的工具使得所有团队成员在此时将焦点集中在系统的整体行为而非子系统级别的行为，每位成员均应负责为不同用例编写出一些运行描述模板。然后将全部运行描述模板集中在一起，经过梳理后产生功能需求，此时产生的功能需求是以目标为导向的，因为每个需求均对应一个或一些功能。
-	对于如厕互动装置项目来说，经过上述分析后总结归纳的功能需求如下：
-人体探测子系统	提示音探测子系统	尿液探测子系统	数据处理子系统	游戏子系统	显示子系统
+### vi.	提取功能需求
+
+运行描述模板是非常有用的工具使得所有团队成员在此时将焦点集中在系统的整体行为而非子系统级别的行为，每位成员均应负责为不同用例编写出一些运行描述模板。然后将全部运行描述模板集中在一起，经过梳理后产生功能需求，此时产生的功能需求是以目标为导向的，因为每个需求均对应一个或一些功能。
+
+对于如厕互动装置项目来说，经过上述分析后总结归纳的功能需求如下：
+>人体探测子系统	提示音探测子系统	尿液探测子系统	数据处理子系统	游戏子系统	显示子系统
 互动装置能够探测到有人靠近	互动装置能够探测到成年男士发出的提示声音	互动装置能够探测到尿液压力	互动装置能够将人体探测信号进行转换、处理	互动装置能够接收到处理后的尿液压力信号并在游戏中进行正确计算	互动装置能够显示操作提示
 互动装置能够探测同一使用者其并未离开		互动装置的多个探测点可以探测到尿液的方向	互动装置能够将声音信号进行转换、处理	互动装置能够接收到处理后的尿液方向信号并在游戏中进行正确计算	互动装置能够在重复播放操作提示时在一定时间内未探测到提示音则返回播放广告
 			互动装置能够将尿液压力信号进行转换、处理并传递给游戏部分		互动装置能够显示倒计时
