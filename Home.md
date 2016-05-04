@@ -4,9 +4,11 @@ Welcome to the Getting-Design-Right-CN wiki!
 
 文章分为两篇：
 一篇为完整的研发文档，详细描述了研发流程中需要实施的各步骤，但篇幅较长。
+
 [Complete article](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article)
 
 另一篇为简化后的研发文档，以图表为主，省略了部分分析，仅留下主要结果。
+
 [Simplified Article](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Simplified-Article)
 
 读者可根据情况自行选择。
