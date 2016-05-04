@@ -2,7 +2,8 @@ Welcome to the Getting-Design-Right-CN wiki!
 
 本文根据《Getting Design Right》一书中所描述的流程开发一件新产品，即：男士如厕互动装置。该书由美国康奈尔大学教授 Peter L. Jackson 编写，并由该大学系统工程系 David Schneider 教授推荐。
 
-![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/Preface.jpg)![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/8steps.jpg)
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/Preface.jpg)
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/8steps.jpg)
 
 文章分为两篇：
 
