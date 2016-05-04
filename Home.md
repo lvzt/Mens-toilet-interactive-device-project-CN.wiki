@@ -17,4 +17,4 @@ Welcome to the Getting-Design-Right-CN wiki!
 
 读者可根据情况自行选择。
 
-`版权归作者所有，如想转载请与作者联系`
+**_版权归作者所有，如想转载请与作者联系_**
