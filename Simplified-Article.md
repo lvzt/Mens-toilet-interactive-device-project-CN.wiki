@@ -2,6 +2,8 @@ _本文为了简化《男士如厕互动装置项目》文档的阅读量而编�
 
 [完整文档](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article)
 
+_**版权归作者所有，如想转载请与作者联系**_
+
 # 1. 定义阶段
 
 ## 项目选择：
@@ -164,4 +166,4 @@ _本文为了简化《男士如厕互动装置项目》文档的阅读量而编�
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/backtracking%20analysis.jpg)
 
-
+_**版权归作者所有，如想转载请与作者联系**_
