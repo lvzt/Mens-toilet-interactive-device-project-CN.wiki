@@ -81,6 +81,87 @@ _本文为了简化《男士如厕互动装置项目》文档的阅读量而编�
 游戏子系统；
 
 # 4. 优化阶段
+## 为产品目标分配权重对设计方案进行比较并作出选择：
 
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/select%20alternative%20after%20calculating.jpg)
+
+# 5. 开发阶段
+## 根据子系统功能设计系统行为：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/activity%20diagram%20v1.1.jpg)
+
+## 识别系统状态：
+### 人体探测子系统状态图：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E4%BA%BA%E4%BD%93%E6%8E%A2%E6%B5%8B%E5%AD%90%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81%E5%9B%BE.jpg)
+
+### 提示音探测子系统状态图：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E6%8F%90%E7%A4%BA%E9%9F%B3%E6%8E%A2%E6%B5%8B%E5%AD%90%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81%E5%9B%BE.jpg)
+
+### 尿液探测子系统状态图：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E5%B0%BF%E6%B6%B2%E6%8E%A2%E6%B5%8B%E5%AD%90%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81%E5%9B%BE.jpg)
+
+### 游戏子系统状态图：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E6%B8%B8%E6%88%8F%E5%AD%90%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81%E5%9B%BE.jpg)
+
+### 显示子系统状态图：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E6%98%BE%E7%A4%BA%E5%AD%90%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81%E5%9B%BE.jpg)
+
+### 数据处理子系统状态图：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E5%AD%90%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81%E5%9B%BE.jpg)
+
+## 衍生需求分析并追溯到原始需求：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/trace%20back%20to%20original%20requirement.jpg)
+
+## 识别功能关系：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/functional%20matrix.jpg)
+
+## 设计草图：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/design%20sketch.jpg)
+
+## 粗略材料清单：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/material%20list.jpg)
+
+# 6. 确认阶段
+## 开发测试计划：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/test%20plan.jpg)
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/non-functional%20test.jpg)
+
+## 故障分析：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/FMEA.jpg)
+
+# 7. 执行阶段
+## 开发项目任务列表并跟踪完成情况：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/trace%20task%20completion.jpg)
+
+## 任务输入-输出矩阵：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/task%20input%20output%20matrix.jpg)
+
+## 根据可用资源调整后的任务时间安排：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/project%20schedule%20in%20Gantt%20after%20adjust%20with%20delay.jpg)
+
+## 实施评审：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/project%20review.jpg)
+
+# 8. 迭代阶段
+## 退回策略：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/backtracking%20analysis.jpg)
 
 
