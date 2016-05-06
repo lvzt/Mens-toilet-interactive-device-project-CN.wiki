@@ -641,30 +641,37 @@
 >
 超声波探测装置可以采用：
 >
->超声波测距模块（HC-SR04） 
+超声波测距模块（HC-SR04） -
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E8%B6%85%E5%A3%B0%E6%B3%A2%E6%B5%8B%E8%B7%9D%E6%A8%A1%E5%9D%97%EF%BC%88HC-SR04%EF%BC%89.jpg)
 >
 超声波接近开关 - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E8%B6%85%E5%A3%B0%E6%B3%A2%E6%8E%A5%E8%BF%91%E5%BC%80%E5%85%B3.jpg)
 >
 红外探测装置可采用：
 人体红外感应模块（HC-SR501） - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E4%BA%BA%E4%BD%93%E7%BA%A2%E5%A4%96%E6%84%9F%E5%BA%94%E6%A8%A1%E5%9D%97%EF%BC%88HC-SR501%EF%BC%89.jpg)
 >
 提示音探测装置可采用：
 >
 麦克风模块 - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E9%BA%A6%E5%85%8B%E9%A3%8E%E6%A8%A1%E5%9D%97.jpg)
 >
 M08-A 语音识别模块 - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/M08-A%20%E8%AF%AD%E9%9F%B3%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9D%97.jpg)
 >
 尿液方向探测器可采用：
 >
 各形平面多点探测器 - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E5%90%84%E5%BD%A2%E5%B9%B3%E9%9D%A2%E5%A4%9A%E7%82%B9%E6%8E%A2%E6%B5%8B%E5%99%A8.jpg)
 >
 球形或台形多点探测器 – 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E7%90%83%E5%BD%A2%E6%88%96%E5%8F%B0%E5%BD%A2%E5%A4%9A%E7%82%B9%E6%8E%A2%E6%B5%8B%E5%99%A8.jpg)
 >
 探测尿液可采用：
@@ -672,39 +679,48 @@ M08-A 语音识别模块 -
 液体压力传感器：
 >
 PPS-010-01/10bar陶瓷压力传感器 - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/PPS-010-01_10bar%E9%99%B6%E7%93%B7%E5%8E%8B%E5%8A%9B%E4%BC%A0%E6%84%9F%E5%99%A8.jpg)
 >
 平膜盒式高速响应传感器 - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E5%B9%B3%E8%86%9C%E7%9B%92%E5%BC%8F%E9%AB%98%E9%80%9F%E5%93%8D%E5%BA%94%E4%BC%A0%E6%84%9F%E5%99%A8.jpg)
 >
 流量传感器：
 >
 S201水流量传感器 - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/S201%E6%B0%B4%E6%B5%81%E9%87%8F%E4%BC%A0%E6%84%9F%E5%99%A8.jpg)
 >
 饮水机流量传感器 -
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E9%A5%AE%E6%B0%B4%E6%9C%BA%E6%B5%81%E9%87%8F%E4%BC%A0%E6%84%9F%E5%99%A8.jpg)
 >
 流速传感器：
 >
 超声波液体流速传感器TCF1M-20TR2 -
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E8%B6%85%E5%A3%B0%E6%B3%A2%E6%B6%B2%E4%BD%93%E6%B5%81%E9%80%9F%E4%BC%A0%E6%84%9F%E5%99%A8TCF1M-20TR2.jpg) 
 >
 液晶显示器可采用：
 8寸彩色液晶显示器L8008 - 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/8%E5%AF%B8%E5%BD%A9%E8%89%B2%E6%B6%B2%E6%99%B6%E6%98%BE%E7%A4%BA%E5%99%A8L8008.jpg)
 >
 数据处理可采用：
 >
 Mini PC – 
 >
-Raspberry Pi （树莓派）
+Raspberry Pi （树莓派）-
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/Raspberry%20Pi%20%EF%BC%88%E6%A0%91%E8%8E%93%E6%B4%BE%EF%BC%89.jpg)
 >
-Pcduino
+Pcduino -
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/Pcduino.jpg)
 >
-单片机（Arduino） + 普通 PC（一体机）
+单片机（Arduino） + 普通 PC（一体机）-
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E5%8D%95%E7%89%87%E6%9C%BA%EF%BC%88Arduino%EF%BC%89.jpg)
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/%E6%99%AE%E9%80%9A%20PC%EF%BC%88%E4%B8%80%E4%BD%93%E6%9C%BA%EF%BC%89.jpg)
 >
