@@ -1284,6 +1284,10 @@ FMEA如前所述是一种自底向上的分析模式，可以从基本的部件�
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/task%20input%20output%28low%29.jpg)
 
+对任务输入―输出矩阵进行总结。
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/task%20input%20output%20matrix.jpg)
+
 ### v.	建立任务优先顺序关系
 
 通过任务输入―输出矩阵可以很容易的得到任务优先顺序矩阵，该矩阵描述了各任务的开始执行的先后顺序，表中的“1”表示行任务要在列任务之前完成。
