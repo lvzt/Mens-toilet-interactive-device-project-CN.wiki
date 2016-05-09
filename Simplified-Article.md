@@ -139,9 +139,9 @@ _注：根据此状态变化视图已经可以申请发明专利_
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/design%20sketch.jpg)
 
-## 粗略材料清单：
+## 粗略材料清单及成本分析：
 
-![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/material%20list.jpg)
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/cost%20analysis.jpg)
 
 # 6. 确认阶段
 ## 开发测试计划：
