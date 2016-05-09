@@ -125,6 +125,16 @@ _**版权归作者所有，如想转载请与作者联系**_
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/functional%20matrix.jpg)
 
+## 状态变化视图：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/state_change.jpg)
+
+_注：根据此状态变化视图已经可以申请发明专利_
+
+## 接口识别：
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/identify%20interface%20analysis.jpg)
+
 ## 设计草图：
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/design%20sketch.jpg)
