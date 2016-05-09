@@ -176,4 +176,6 @@ _注：根据此状态变化视图已经可以申请发明专利_
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/backtracking%20analysis.jpg)
 
+[完整文档](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article)
+
 _**版权归作者所有，如想转载请与作者联系**_
