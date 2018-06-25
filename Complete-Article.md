@@ -52,7 +52,7 @@
 ### 4).	[[识别测量单位和竞争者基准|https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article#4%E8%AF%86%E5%88%AB%E6%B5%8B%E9%87%8F%E5%8D%95%E4%BD%8D%E5%92%8C%E7%AB%9E%E4%BA%89%E8%80%85%E5%9F%BA%E5%87%86-1]]
 ### 5).	[[确定目标的技术性能测量|https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article#5%E7%A1%AE%E5%AE%9A%E7%9B%AE%E6%A0%87%E7%9A%84%E6%8A%80%E6%9C%AF%E6%80%A7%E8%83%BD%E6%B5%8B%E9%87%8F-1]]
 ### ii.	[[收集并合理化系统级需求|https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article#ii%E6%94%B6%E9%9B%86%E5%B9%B6%E5%90%88%E7%90%86%E5%8C%96%E7%B3%BB%E7%BB%9F%E7%BA%A7%E9%9C%80%E6%B1%82-1]]
-## c)	[[识别客户提议|https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article#c%E8%AF%86%E5%88%AB%E5%AE%A2%E6%88%B7%E6%8F%90%E8%AE%AE]]
+## c)	[[识别客户提议|https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article#c%E8%AF%86%E5%88%AB%E5%AE%A2%E6%88%B7%E6%8F%90%E8%AE%AE-1]]
 # 3.	[[探索阶段|https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article#3%E6%8E%A2%E7%B4%A2%E9%98%B6%E6%AE%B5-1]]
 ### a)	[[探索与现有设计问题相关的概念|https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article#a%E6%8E%A2%E7%B4%A2%E4%B8%8E%E7%8E%B0%E6%9C%89%E8%AE%BE%E8%AE%A1%E9%97%AE%E9%A2%98%E7%9B%B8%E5%85%B3%E7%9A%84%E6%A6%82%E5%BF%B5]]
 ### i.	[[阐明问题并分解功能|https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/wiki/Complete-Article#i%E9%98%90%E6%98%8E%E9%97%AE%E9%A2%98%E5%B9%B6%E5%88%86%E8%A7%A3%E5%8A%9F%E8%83%BD-1]]
